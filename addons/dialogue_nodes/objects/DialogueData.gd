@@ -16,3 +16,6 @@ extends Resource
 @export var strays: Array[String] = []
 ## Path to the [param CharacterList] resource file.
 @export var characters := ''
+
+func change_variable(key, value):
+	variables[key]["value"] = value
